@@ -15,3 +15,13 @@ type = map(object({
   account_replication_type = string
 }))
 }
+
+variable "vnet" {
+  type = map(object({
+    name = string
+    rg_name = string
+    location = string
+    address_space = list(string)
+
+  }))
+}
